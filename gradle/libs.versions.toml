@@ -1,5 +1,5 @@
 [versions]
-lamp = "4.0.1"
+lamp = "4.0.2"
 paper = "26.3.build.278-stable"
 # Velocity API（プロキシ版mpm向け）
 velocity = "4.4.1"
